@@ -8,7 +8,7 @@
 
 ## Project Milestones
 
-### Part  1
+* Part  1
 - [Team](https://github.com/CMPUT301W24T39/qr-connect-developers/blob/main/doc/team.txt)
 
 ### Part  2
