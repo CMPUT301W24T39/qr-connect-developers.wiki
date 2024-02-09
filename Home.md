@@ -12,9 +12,9 @@
   - [Team](https://github.com/CMPUT301W24T39/qr-connect-developers/blob/main/doc/team.txt)
 
 - Part  2
-  - Product Backlog
-  - User Interface Mockups and Storyboard Sequence
-  - Object-Oriented Analysis: CRC cards
+  - [Product Backlog](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Product-Backlog)
+  - [User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+  - [Object-Oriented Analysis: CRC cards](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Object-Oriented-Analysis:-CRC-Cards)
 
 - Part  3
   - Product Backlog
