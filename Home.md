@@ -5,6 +5,7 @@
 | Tanmay | tlad |
 | Luis | luwei2 |
 | Qiao | qiao6 |
+| Will | wchorkaw |
 
 # Project Milestones
 
