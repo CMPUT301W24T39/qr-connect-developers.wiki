@@ -11,25 +11,25 @@
 - Part  1
   - [Team](https://github.com/CMPUT301W24T39/qr-connect-developers/blob/main/doc/team.txt)
 
-### Part  2
-- Product Backlog
-- User Interface Mockups and Storyboard Sequence
-- Object-Oriented Analysis: CRC cards
+- Part  2
+  - Product Backlog
+  - User Interface Mockups and Storyboard Sequence
+  - Object-Oriented Analysis: CRC cards
 
-### Part  3
-- Product Backlog
-- User Interface Mockups and Storyboard Sequence
-- Object-Oriented Analysis UML Diagrams
+- Part  3
+  - Product Backlog
+  - User Interface Mockups and Storyboard Sequence
+  - Object-Oriented Analysis UML Diagrams
 
-### Part  4
-- Product Backlog
-- User Interface Mockups and Storyboard Sequence
-- Object-Oriented Analysis UML Diagrams
-- Object-Oriented Analysis: CRC cards
+- Part  4
+  - Product Backlog
+  - User Interface Mockups and Storyboard Sequence
+  - Object-Oriented Analysis UML Diagrams
+  - Object-Oriented Analysis: CRC cards
 
-## Sprints
+# Sprints
 
-### [Sprint  1 (February 8,  2024 - February  15,  2024)](#sprint-1)
-- Sprint Planning
-- Daily Standups
-- Sprint Review & Retrospective
+- [Sprint  1 (February 8,  2024 - February  15,  2024)](#sprint-1)
+  - Sprint Planning
+  - Daily Standups
+  - Sprint Review & Retrospective
