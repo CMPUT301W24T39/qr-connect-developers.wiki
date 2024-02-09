@@ -1,14 +1,33 @@
-# Members
-| Name          | CCID          |
-| ------------- | ------------- |
-| Jill          | jference      |
+## Members
+| Name | CCID |
+|------|------|
+| Jill | jference |
 
-# Project Milestones
-* Part 1
-    * 
-* Part 2
-    * 
-* Part 3
-    * 
-* Part 4
-    * 
+
+## Project Milestones
+
+### Part  1
+- Team
+
+### Part  2
+- Product Backlog
+- User Interface Mockups and Storyboard Sequence
+- Object-Oriented Analysis: CRC cards
+
+### Part  3
+- Product Backlog
+- User Interface Mockups and Storyboard Sequence
+- Object-Oriented Analysis UML Diagrams
+
+### Part  4
+- Product Backlog
+- User Interface Mockups and Storyboard Sequence
+- Object-Oriented Analysis UML Diagrams
+- Object-Oriented Analysis: CRC cards
+
+## Sprints
+
+### [Sprint  1 (February 8,  2024 - February  15,  2024)](#sprint-1)
+- Sprint Planning
+- Daily Standups
+- Sprint Review & Retrospective
