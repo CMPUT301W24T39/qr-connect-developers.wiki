@@ -1,4 +1,4 @@
-## Members
+# Members
 | Name | CCID |
 |------|------|
 | Jill | jference |
@@ -6,10 +6,10 @@
 | Luis | luwei2 |
 | Qiao | qiao6 |
 
-## Project Milestones
+# Project Milestones
 
-### Part  1
-- [Team](https://github.com/CMPUT301W24T39/qr-connect-developers/blob/main/doc/team.txt)
+- Part  1
+  - [Team](https://github.com/CMPUT301W24T39/qr-connect-developers/blob/main/doc/team.txt)
 
 ### Part  2
 - Product Backlog
