@@ -29,7 +29,7 @@
 
 # Sprints
 
-- [Sprint  1 (February 8,  2024 - February  15,  2024)](#sprint-1)
+- Sprint  1 (February 8,  2024 - February  15,  2024)
   - Sprint Planning
   - Daily Standups
   - Sprint Review & Retrospective
