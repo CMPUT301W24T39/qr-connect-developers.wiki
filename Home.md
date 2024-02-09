@@ -31,5 +31,5 @@
 
 - Sprint  1 (February 8,  2024 - February  15,  2024)
   - [Sprint Planning](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Planning)
-  - Daily Standups
-  - Sprint Review & Retrospective
+  - [Daily Standups](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Daily-Standups)
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Review-and-Retrospective)
