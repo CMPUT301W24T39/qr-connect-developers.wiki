@@ -26,7 +26,7 @@
     - P0 - Urgent
 - Jill:
   - Added items to the Product Backlog
-  - Created QR-Connect Story Board using Figma
+  - Initialized QR-Connect Story Board using Figma
 
 # February 10, 2024 (Monday)
 - 
