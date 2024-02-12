@@ -1,11 +1,34 @@
-### Note:
+### Note: Midterm week, focusing on tasks during the weekend and start of the week.
 
-# February 10, 2024 (Saturday)
-- 
--
--
+# February 8, 2024 (Monday)
+- _**Attendees**_: Jill
+- Submission of Part 1 of the project, everyone contributed by adding their names to the repo
+
+# February 8, 2024 (Thursday)
+- _**Attendees**_: Jill
+- Jill:
+  - Created GitHub Project for the Product Backlog
+  - Created Github Wiki with Members, Project Milestones, and Sprints
 
 # February 11, 2024 (Sunday)
--
+- _**Attendees**_: Jill
+- Discussion for all the user stories for the application
+  - Story size:
+    - 1 - Tiny
+    - 2 - Small
+    - 3 - Medium
+    - 5 - Large
+    - 8 - X-Large
+  - Risk level (Priority)
+    - P3 - Low
+    - P2 - Medium
+    - P1 - High
+    - P0 - Urgent
+- Jill:
+  - Added items to the Product Backlog
+  - Created QR-Connect Story Board using Figma
+
+# February 10, 2024 (Monday)
+- 
 -
 -
