@@ -6,9 +6,10 @@
 February 8, 2024 - February 15, 2024
 
 # Discussion
-- Initialize the Product Backlog based on user stories
-- Discuss and design draft CRC cards 
-- Discuss ideas for Storyboard sequences
+- Initialize the Product Backlog based on the user stories
+- Discuss and draft the design of the CRC cards 
+- Discuss ideas for Storyboard sequences based on the user stories
 
 # Sprint Plan & Assignments
-- Decide on the app layout and design
+Discussion of all the above-listed points and deciding on the app layout and design
+- Assignment: Everyone
