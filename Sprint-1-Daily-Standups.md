@@ -1,6 +1,6 @@
 ### Note: Midterm week, focusing on tasks during the weekend and start of the week.
 
-# February 8, 2024 (Monday)
+# February 5, 2024 (Monday)
 - _**Attendees**_: Jill
 - Submission of Part 1 of the project, everyone contributed by adding their names to the repo
 
