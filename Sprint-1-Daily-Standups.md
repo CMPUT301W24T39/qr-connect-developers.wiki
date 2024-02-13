@@ -11,7 +11,7 @@
   - Created Github Wiki with Members, Project Milestones, and Sprints
 
 # February 11, 2024 (Sunday)
-- _**Attendees**_: Jill
+- _**Attendees**_: Jill, Qiao
 - Discussion for all the user stories for the application
   - Story size:
     - 1 - Tiny
