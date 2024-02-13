@@ -27,6 +27,9 @@
 - Jill:
   - Added items to the Product Backlog
   - Initialized QR-Connect Story Board using Figma
+- Qiao:
+  - Added User Story and Acceptance Criteria of the first four attendees in the project
+  - Added some classes in CRC cards
 
 # February 10, 2024 (Monday)
 - 
