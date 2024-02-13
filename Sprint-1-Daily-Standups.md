@@ -32,5 +32,6 @@
   - Added some classes in CRC cards
 
 # February 12, 2024 (Monday)
-- - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kervin
-- Draft storyboard
+- _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kervin
+- Discussed the layout. 
+- Draft the storyboard.
