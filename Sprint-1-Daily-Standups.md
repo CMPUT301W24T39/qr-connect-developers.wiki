@@ -31,7 +31,6 @@
   - Added User Story and Acceptance Criteria of the first four attendees in the project
   - Added some classes in CRC cards
 
-# February 10, 2024 (Monday)
-- 
--
--
+# February 12, 2024 (Monday)
+- - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kervin
+- Draft storyboard
