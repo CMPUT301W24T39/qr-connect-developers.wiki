@@ -35,3 +35,9 @@
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kervin
 - Discussed the layout. 
 - Draft the storyboard.
+
+# February 15, 2024 (Wed)
+- _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
+- Finished the storyboard sequences.
+- Created app UIs template.
+- CRC cards
