@@ -16,4 +16,3 @@
 - Product Backlog work division went well
 - Overall work division should be more organized
 - UI Design and Storyboard was a lot of work, more people were needed on that
-- Will start planning for the next sprint more realistically
