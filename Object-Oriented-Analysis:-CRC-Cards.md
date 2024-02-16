@@ -21,6 +21,7 @@ Link: [LucidChart CRC Cards](https://lucid.app/lucidchart/638bab91-126a-47ec-97a
 <img width="842" alt="image" src="https://github.com/CMPUT301W24T39/qr-connect-developers/assets/92000266/8c9b3a38-2a2d-4811-973a-e114c70f56be">
 
 - QR
+
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/92000266/8ef733cc-8928-4bc7-b4f5-d5df25f4d5e7)
 
 - Image Service
