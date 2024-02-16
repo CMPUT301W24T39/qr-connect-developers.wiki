@@ -1,7 +1,10 @@
 # Attendees
-- [x] Jill Ference
-- [x] Tanmay Lad
-- [x] Qiao Zhu
+- [x] Jill
+- [x] Tanmay
+- [x] Qiao
+- [x] Luis
+- [x] Will
+- [x] Kevin
 
 # Time Frame
 February 8, 2024 - February 15, 2024
