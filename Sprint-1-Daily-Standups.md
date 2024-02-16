@@ -40,6 +40,8 @@
   - Added user stories and their acceptance criteria to backlog  
 - Tanmay:
   - Added attendee stories to backlog
+- Will:
+  - Added admin stories to product backlog
 
 # February 12, 2024 (Monday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
@@ -71,6 +73,9 @@
   - Worked on the CRC cards
 - Tanmay:
   - Added UI elements in figma for Mockups
+- Will:
+  - Edited product backlog
+  - Worked on storyboard
 
 # February 15, 2024 (Thursday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
@@ -89,3 +94,7 @@
 - Tanmay:
   - Created UI Mockups
   - Added UI Mockup elements to storyboard
+- Will:
+  - Edited UI mockups and brought them over to the storyboard
+  - Worked on storyboard
+  - Added UI mockups and storyboard to wiki
