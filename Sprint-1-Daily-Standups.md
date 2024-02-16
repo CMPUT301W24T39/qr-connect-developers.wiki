@@ -61,7 +61,7 @@
   - Work on CRC cards and storyboard
 - Luis: 
   - Added UIs in storyboard
--Kevin:
+- Kevin:
   - Worked on the CRC cards
 
 # February 15, 2024 (Thursday)
@@ -76,5 +76,5 @@
 - Luis: 
   - Worked UI Mockups
   - CRC Cards modification
--Kevin:
+- Kevin:
   -  CRC cards modifications
