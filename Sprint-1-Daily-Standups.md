@@ -38,6 +38,8 @@
   - Created CRC cards
 - Kevin:
   - Added user stories and their acceptance criteria to backlog  
+- Tanmay:
+  - Added attendee stories to backlog
 
 # February 12, 2024 (Monday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
@@ -63,6 +65,8 @@
   - Added UIs in storyboard
 - Kevin:
   - Worked on the CRC cards
+- Tanmay:
+  - Added UI elements in figma
 
 # February 15, 2024 (Thursday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
@@ -78,3 +82,6 @@
   - CRC Cards modification
 - Kevin:
   -  CRC cards modifications
+- Tanmay:
+  - Created UI Mockups
+  - Added UI Mockup elements to storyboard
