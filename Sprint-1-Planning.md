@@ -23,4 +23,4 @@ February 8, 2024 - February 15, 2024
 2. Product Backlog: Everyone
 3. UI Mockups: Jill, Tanmay, Luis
 4. Storyboard: Jill, Tanmay, Luis, Will, Qiao
-5. CRC Cards: Qiao, Kevin
+5. CRC Cards: Luis, Qiao, Kevin
