@@ -37,6 +37,8 @@
 - Draft the storyboard
 - Jill:
   - Sketched some of the storyboard sequences
+- Qiao:
+  - Work on CRC cards and storyboard
 
 # February 14, 2024 (Wednesday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
@@ -45,6 +47,8 @@
 - CRC cards
 - Jill:
   - Sketched more of the storyboard sequences
+- Qiao:
+  - Work on CRC cards and storyboard
 
 # February 15, 2024 (Thursday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
