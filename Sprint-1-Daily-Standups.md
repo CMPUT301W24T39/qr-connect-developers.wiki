@@ -67,6 +67,7 @@
 - CRC cards
 - Jill:
   - Worked on UI Mockups and storyboard
+  - Added Halfway Checkpoints to Product Backlog
   - Uploaded Product Backlog screenshots to Wiki
 - Luis: 
   - Worked UI Mockups
