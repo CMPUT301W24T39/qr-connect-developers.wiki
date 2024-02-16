@@ -1,7 +1,11 @@
 # Product Backlog 
 Link: [Backlog](https://github.com/orgs/CMPUT301W24T39/projects/2/views/1)
 ## Product Backlog Screenshot(s)
-
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/ab0fb2eb-2bb9-4b08-8d88-cb82bc87f1f3)
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/50a63ae2-8400-454c-bb0c-aaf6b6f21d26)
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/32181c7b-ff2e-46ae-a10e-cd3aaf7562fe)
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/028ccffb-5bfb-4ead-9c05-5f06eabf8b38)
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/409f6b4e-8f8d-47d9-b5de-ecc97def2da3)
 ## Card Screenshot(s)
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/3f16e79e-6e7d-4503-96bb-2784e4870f75)
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/53f2c768-ccab-4724-aac0-c059bbf465f0)
