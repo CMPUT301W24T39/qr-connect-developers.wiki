@@ -53,6 +53,8 @@
   - Created template of storyboard
 - Tanmay:
   - Work on storyboard draft
+- Kevin:
+  - Worked on storyboard draft
 
 # February 14, 2024 (Wednesday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kevin
