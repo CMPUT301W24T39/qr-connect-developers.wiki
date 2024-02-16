@@ -6,6 +6,7 @@
 | Luis | luwei2 |
 | Qiao | qiao6 |
 | Will | wchorkaw |
+| Kevin | thekkuda |
 
 # Project Milestones
 
