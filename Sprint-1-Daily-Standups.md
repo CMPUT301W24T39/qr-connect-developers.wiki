@@ -51,7 +51,7 @@
   - Created template of storyboard
 
 # February 14, 2024 (Wednesday)
-- _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
+- _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kevin
 - Finished the storyboard sequences
 - Created app UIs template
 - CRC cards
