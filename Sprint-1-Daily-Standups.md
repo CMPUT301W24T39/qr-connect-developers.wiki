@@ -1,17 +1,17 @@
 ### Note: Midterm week, focusing on tasks during the weekend and start of the week.
 
 # February 5, 2024 (Monday)
-- _**Attendees**_: Jill
+- _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
 - Submission of Part 1 of the project, everyone contributed by adding their names to the repo
 
 # February 8, 2024 (Thursday)
-- _**Attendees**_: Jill
+- _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
 - Jill:
   - Created GitHub Project for the Product Backlog
   - Created Github Wiki with Members, Project Milestones, and Sprints
 
 # February 11, 2024 (Sunday)
-- _**Attendees**_: Jill, Qiao
+- _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
 - Discussion for all the user stories for the application
   - Story size:
     - 1 - Tiny
@@ -32,12 +32,25 @@
   - Added some classes in CRC cards
 
 # February 12, 2024 (Monday)
-- _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kervin
-- Discussed the layout. 
-- Draft the storyboard.
+- _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
+- Discussed the layout
+- Draft the storyboard
+- Jill:
+  - Sketched some of the storyboard sequences
 
-# February 15, 2024 (Wed)
+# February 14, 2024 (Wednesday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
-- Finished the storyboard sequences.
-- Created app UIs template.
+- Finished the storyboard sequences
+- Created app UIs template
 - CRC cards
+- Jill:
+  - Sketched more of the storyboard sequences
+
+# February 15, 2024 (Thursday)
+- _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
+- Finished the storyboard sequences
+- Created app UIs template
+- CRC cards
+- Jill:
+  - Worked on UI Mockups and storyboard
+  - Uploaded Product Backlog screenshots to Wiki
