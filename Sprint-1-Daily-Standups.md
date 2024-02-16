@@ -37,7 +37,7 @@
   - Added stories to backlog
   - Created CRC cards
 - Kevin:
-  -Added user stories and their acceptance criteria to backlog  
+  *Added user stories and their acceptance criteria to backlog  
 
 # February 12, 2024 (Monday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
@@ -62,7 +62,7 @@
 - Luis: 
   - Added UIs in storyboard
 -Kevin:
-  - Worked on the CRC cards
+  *  Worked on the CRC cards
 
 # February 15, 2024 (Thursday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
@@ -77,4 +77,4 @@
   - Worked UI Mockups
   - CRC Cards modification
 -Kevin:
-  - CRC cards modifications
+  *  CRC cards modifications
