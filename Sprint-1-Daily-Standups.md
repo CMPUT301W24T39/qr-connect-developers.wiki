@@ -46,7 +46,7 @@
 - Jill:
   - Sketched some of the storyboard sequences
 - Qiao:
-  - Work on CRC cards and storyboard
+  - Worked on CRC cards and storyboard
 - Luis:
   - Created template of storyboard
 
@@ -58,7 +58,7 @@
 - Jill:
   - Sketched more of the storyboard sequences
 - Qiao:
-  - Work on CRC cards and storyboard
+  - Worked on CRC cards and storyboard
 - Luis: 
   - Added UIs in storyboard
 - Kevin:
