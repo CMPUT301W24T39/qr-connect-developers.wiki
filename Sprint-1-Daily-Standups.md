@@ -51,6 +51,8 @@
   - Worked on CRC cards and storyboard
 - Luis:
   - Created template of storyboard
+- Tanmay:
+  - Work on storyboard draft
 
 # February 14, 2024 (Wednesday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kevin
@@ -66,7 +68,7 @@
 - Kevin:
   - Worked on the CRC cards
 - Tanmay:
-  - Added UI elements in figma
+  - Added UI elements in figma for Mockups
 
 # February 15, 2024 (Thursday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
