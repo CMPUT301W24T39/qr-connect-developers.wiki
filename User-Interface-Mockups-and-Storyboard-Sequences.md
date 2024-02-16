@@ -18,6 +18,10 @@
 
  Storyboard Sequence of Organizer:
 <img width="5291" alt="profile-storyboard" src="https://github.com/CMPUT301W24T39/qr-connect-developers/assets/59936244/72be8d9a-3bc2-4f19-b3af-c86e7f648181">
+
+ Storyboard Sequence of Attendee:
 <img width="4153" alt="login-storyboard" src="https://github.com/CMPUT301W24T39/qr-connect-developers/assets/59936244/62aa64c8-ef52-43da-8bfc-5004df956d57">
+
+ Storyboard Sequence of Administrator:
 <img width="3619" alt="admin-storyboard" src="https://github.com/CMPUT301W24T39/qr-connect-developers/assets/59936244/dc261ca3-7c53-4536-b2c1-9190c9592fd9">
 
