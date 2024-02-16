@@ -16,6 +16,4 @@
 
 <img width="352" alt="image" src="https://github.com/CMPUT301W24T39/qr-connect-developers/assets/92000266/3646c0e4-d63d-4adb-8ffd-33e17c449a99">
 
-Storyboard sequence of Administrator
-![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/93162065/6f3a7594-ed5d-46af-80ae-3ce2f5a98d4f)
 
