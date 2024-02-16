@@ -30,6 +30,9 @@
 - Qiao:
   - Added User Story and Acceptance Criteria of the first four attendees in the project
   - Added some classes in CRC cards
+- Luis:
+  - Added stories to backlog
+  - Created CRC cards  
 
 # February 12, 2024 (Monday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
@@ -39,6 +42,8 @@
   - Sketched some of the storyboard sequences
 - Qiao:
   - Work on CRC cards and storyboard
+- Luis:
+  - Created template of storyboard
 
 # February 14, 2024 (Wednesday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
@@ -49,6 +54,8 @@
   - Sketched more of the storyboard sequences
 - Qiao:
   - Work on CRC cards and storyboard
+- Luis: 
+  - Added UIs in storyboard
 
 # February 15, 2024 (Thursday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
@@ -58,3 +65,6 @@
 - Jill:
   - Worked on UI Mockups and storyboard
   - Uploaded Product Backlog screenshots to Wiki
+- Luis: 
+  - Worked UI Mockups
+  - CRC Cards modification
