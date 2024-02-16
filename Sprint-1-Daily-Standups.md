@@ -9,6 +9,9 @@
 - Jill:
   - Created GitHub Project for the Product Backlog
   - Created Github Wiki with Members, Project Milestones, and Sprints
+- Luis:
+  - Created new repo with XML templates 
+
 
 # February 11, 2024 (Sunday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
