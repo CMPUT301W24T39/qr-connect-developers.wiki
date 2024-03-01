@@ -1,3 +1,5 @@
+### February 26, 2024 (Sunday) - March 2, 2024 (Saturday)
+
 # February 27, 2024 (Tuesday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
 - Discussed plan for completing part 3
