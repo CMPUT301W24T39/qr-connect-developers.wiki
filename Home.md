@@ -30,8 +30,22 @@
   - Object-Oriented Analysis: CRC cards
 
 # Sprints
+- Sprint  1 (February 4,  2024 - February  10,  2024)
+  - [Sprint Planning](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Planning)
+  - [Daily Standups](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Daily-Standups)
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Review-and-Retrospective)
 
-- Sprint  1 (February 8,  2024 - February  15,  2024)
+- Sprint  2 (February 11,  2024 - February  17,  2024)
+  - [Sprint Planning](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Planning)
+  - [Daily Standups](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Daily-Standups)
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Review-and-Retrospective)
+
+- Sprint  3 (February 25,  2024 - March 2,  2024)
+  - [Sprint Planning](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Planning)
+  - [Daily Standups](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Daily-Standups)
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Review-and-Retrospective)
+
+- Sprint  4 (March 3,  2024 - March 9,  2024)
   - [Sprint Planning](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Planning)
   - [Daily Standups](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Daily-Standups)
   - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-1-Review-and-Retrospective)
