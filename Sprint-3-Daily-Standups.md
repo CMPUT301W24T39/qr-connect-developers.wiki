@@ -7,5 +7,5 @@
 
 # February 29, 2024 (Thursday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Kevin
--
+- Discussed Part 2 feedback with TA
 
