@@ -4,6 +4,6 @@
 - Discussed what everyone's tasks will be for part 3
 
 # February 29, 2024 (Thursday)
-- _**Attendees**_: Jill, Qiao, Luis
+- _**Attendees**_: Jill, Qiao, Luis, Tanmay, Kevin
 -
 
