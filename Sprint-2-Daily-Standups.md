@@ -1,4 +1,5 @@
-### Note: Midterm week, focusing on tasks during the weekend and start of the week.
+### February 11, 2024 (Sunday) - February 17, 2024 (Saturday)
+#### Note: Midterm week, focusing on tasks during the weekend and start of the week.
 
 # February 11, 2024 (Sunday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
@@ -47,9 +48,9 @@
 
 # February 14, 2024 (Wednesday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kevin
-- Finished the storyboard sequences
-- Created app UIs template
-- CRC cards
+- Worked on storyboard sequences
+- Worked on UI Mockups
+- Worked on CRC cards
 - Jill:
   - Sketched more of the storyboard sequences
 - Qiao:
@@ -65,10 +66,11 @@
   - Worked on storyboard
 
 # February 15, 2024 (Thursday)
-- _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will
-- Finished the storyboard sequences
-- Created app UIs template
-- CRC cards
+- _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kevin
+- Worked on storyboard sequences
+- Worked on UI Mockup
+- Worked on CRC cards
+- Worked on halfway checkpoints for Product Backlog
 - Jill:
   - Worked on UI Mockups and storyboard
   - Added Halfway Checkpoints to Product Backlog
@@ -85,3 +87,10 @@
   - Edited UI mockups and brought them over to the storyboard
   - Worked on storyboard
   - Added UI mockups and storyboard to wiki
+
+# February 16, 2024 (Friday)
+- _**Attendees**_: Jill, Qiao, Luis, Tanmay, Will, Kevin
+- Reviewed and finished the storyboard sequences
+- Reviewed and finished UI Mockups
+- Reviewed and finished CRC Cards
+- Reviewed and finished Product Backlogs
