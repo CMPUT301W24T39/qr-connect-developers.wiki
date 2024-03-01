@@ -1,5 +1,5 @@
 ### February 11, 2024 (Sunday) - February 17, 2024 (Saturday)
-#### Note: Midterm week, focusing on tasks during the weekend and start of the week.
+#### Note: Midterm week, focusing on tasks whenever convenient for everyone.
 
 # February 11, 2024 (Sunday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
