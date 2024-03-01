@@ -21,7 +21,7 @@
 - Part  3
   - [Product Backlog](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Product-Backlog)
   - [User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
-  - Object-Oriented Analysis UML Diagrams
+  - [Object-Oriented Analysis UML Diagrams](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Part-3-UML-Diagram)
 
 - Part  4
   - [Product Backlog](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Product-Backlog)
