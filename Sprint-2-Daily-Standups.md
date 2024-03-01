@@ -1,0 +1,9 @@
+# February 27, 2024 (Tuesday)
+- _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
+- Discussed plan for completing part 3
+- Discussed what everyone's tasks will be for part 3
+
+# February 29, 2024 (Thursday)
+- _**Attendees**_: Jill, Qiao, Luis
+-
+
