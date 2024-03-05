@@ -19,15 +19,15 @@
   - [Object-Oriented Analysis: CRC cards](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Object-Oriented-Analysis:-CRC-Cards)
 
 - Part  3
-  - [Product Backlog](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Product-Backlog)
-  - [User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+  - [Product Backlog](https://github.com/orgs/CMPUT301W24T39/projects/2/views/1)
+  - [User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Part-3-User-Interface-Mockups-and-Storyboard-Sequences)
   - [Object-Oriented Analysis UML Diagrams](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Part-3-UML-Diagram)
 
 - Part  4
-  - [Product Backlog](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Product-Backlog)
-  - [User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
-  - Object-Oriented Analysis UML Diagrams
-  - Object-Oriented Analysis: CRC cards
+  - [Product Backlog]()
+  - [User Interface Mockups and Storyboard Sequence]()
+  - [Object-Oriented Analysis UML Diagrams]()
+  - [Object-Oriented Analysis: CRC cards]()
 
 # Sprints
 - Sprint  1 (February 4,  2024 - February  10,  2024)
