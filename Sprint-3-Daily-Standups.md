@@ -1,4 +1,5 @@
 ### February 26, 2024 (Sunday) - March 2, 2024 (Saturday)
+#### Note: Since it is another midterm week, we focused on starting everything this week but completing everything next week for Part 3.
 
 # February 27, 2024 (Tuesday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
