@@ -12,4 +12,4 @@
 - Everyone started working on their sections for Part 3
 
 # Takeaways:
-- N/A
+- No takeaways since it was a slower week due to midterms
