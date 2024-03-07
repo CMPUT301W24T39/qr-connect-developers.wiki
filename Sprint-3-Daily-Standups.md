@@ -11,3 +11,5 @@
 - Discussed Part 2 feedback with TA
 - Jill:
   - Updated Wiki page for Part 3 (project milestones and sprints)
+- Tanmay:
+  - Updated figma Mockup page based on feedback
