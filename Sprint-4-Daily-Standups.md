@@ -5,3 +5,4 @@
 
 # March 6, 2024 (Wednesday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Kevin, Will
+
