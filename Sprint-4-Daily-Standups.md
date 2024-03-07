@@ -8,13 +8,9 @@
   - Updated the Part 3 Attendee user stories in the Product Backlog
   - Worked on updating the UI Mockups and Storyboard Sequence
 - Qiao:
-  - 
 - Luis:
-  - 
 - Tanmay:
-  - 
 - Kevin:
-  - 
 
 # March 6, 2024 (Wednesday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Kevin, Will
@@ -24,13 +20,9 @@
 - Jill:
   - Updated the UI Mockups and Storyboard Sequence
 - Qiao:
-  - 
 - Luis:
-  - 
 - Tanmay:
-  - 
 - Kevin:
-  - 
 
 # March 7, 2024 (Thursday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
