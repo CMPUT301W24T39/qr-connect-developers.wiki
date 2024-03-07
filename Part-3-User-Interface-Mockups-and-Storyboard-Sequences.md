@@ -4,6 +4,7 @@
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/6b825569-d6fd-4ddb-b37f-866fd9e46b29)
 
 Loading Screens
+
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/d2f61d19-4a05-41de-bef6-e1e8fbcdbc63)
 Admin Part 1/3
 
