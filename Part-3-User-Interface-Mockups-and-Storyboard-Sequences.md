@@ -2,9 +2,11 @@
  Link: [Figma](https://www.figma.com/file/Ac2dZDV4r8goagrrRIEnTT/CMPUT301T39?type=design&node-id=0-1&mode=design&t=ua02impwDlhlqlMy-0)
 
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/6b825569-d6fd-4ddb-b37f-866fd9e46b29)
+
 Loading Screens
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/d2f61d19-4a05-41de-bef6-e1e8fbcdbc63)
 Admin Part 1/3
+
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/84378259-f7ba-43bf-9d3f-9bbf0186ee3e)
 Admin Part 2/3
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/76a596bc-93a3-41a6-88e7-5af4c60f8c27)
