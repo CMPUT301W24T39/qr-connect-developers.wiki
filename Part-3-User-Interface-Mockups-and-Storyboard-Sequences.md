@@ -37,3 +37,47 @@ Other
 
 # Storyboard Sequences
  Link: [FigJam](https://www.figma.com/file/Qc1Usq43UmyqNI2kuunQIo/QR-Connect-Story-Board?type=whiteboard&node-id=0-1&t=ACOMBVOLlOTOfO3l-0) 
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/30956f77-3c83-438f-bf3b-9462172a1624)
+
+Loading Part 1/1
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/f5898c12-f290-45dd-baa8-072a4b78b732)
+
+Admin Part 1/2
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/6ec557c9-703b-4f28-9622-f0de8adf2e8d)
+
+Admin Part 2/2
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/c93117bd-b2bf-481d-9367-8bfbd1e98412)
+
+Attendee Part 1/3
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/e891e77f-ecf3-4736-ad34-3d26656901e9)
+
+Attendee Part 2/3
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/b030a0f4-9cc1-4be3-9edd-40d48e20dc56)
+
+Attendee Part 3/3
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/9f77ce2d-936c-4057-af92-20fca5067de3)
+
+Organizer Part 1/2
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/b1f5841c-f506-4268-a8ca-3bff08a1dd83)
+
+Organizer Part 2/2
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/b266d572-278e-4804-affa-80fbba48cb98)
+
+
+
+
+
+
+
+
+
+
