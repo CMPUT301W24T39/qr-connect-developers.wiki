@@ -34,6 +34,8 @@
   - Worked on UMl diagram and added Javadoc comments to most of the classes
 - Tanmay:
   - Added features for loading screen
+- Luis:
+  - Worked on notification page, UML, helped Git issues and scanning camaera page.
 
 # March 8, 2024 (Friday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will
@@ -45,3 +47,5 @@
 - Tanmay:
   - Saving userID in device's storage
   - Test case for splash
+- Luis: 
+  - Linked the eventDetails to the db. Finished capcity limit feature. 
