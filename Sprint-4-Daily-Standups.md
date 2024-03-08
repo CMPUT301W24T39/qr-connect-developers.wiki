@@ -7,7 +7,7 @@
 - Jill:
   - Updated the Part 3 Attendee user stories in the Product Backlog
   - Worked on updating the UI Mockups and Storyboard Sequence
-- Qiao:
+- Qiao: Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
 - Luis:
 - Tanmay:
 - Kevin:
@@ -19,11 +19,12 @@
 - Planned integration of parts to git
 - Jill:
   - Updated the UI Mockups and Storyboard Sequence
-- Qiao:
+- Qiao: Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
 - Luis:
 - Tanmay:
 - Kevin:
 
 # March 7, 2024 (Thursday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
+- Qiao: Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
 
