@@ -8,7 +8,7 @@
   - Updated the Part 3 Attendee user stories in the Product Backlog
   - Worked on updating the UI Mockups and Storyboard Sequence
 - Qiao: Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
-- Luis:
+- Luis: Worked on Git, UML, EventDeatilsPages
 - Tanmay: Worked on figma UI Mockup
 - Kevin:
 
@@ -20,7 +20,7 @@
 - Jill:
   - Updated the UI Mockups and Storyboard Sequence
 - Qiao: Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
-- Luis:
+- Luis: Updated the Attendee List, event Details page, and event detail activity. 
 - Tanmay: Start implementation of loading screen
 - Kevin:
 
