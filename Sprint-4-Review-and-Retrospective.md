@@ -12,6 +12,7 @@
 - Updated Product Backlogs with Part 3 user stories
 - UML diagram
 - Code/Test cases for most of the halfway checkpoint user stories
+- US 01.01.01, US 01.01.02, US 01.07.01, US 01.02.01, US 01.05.01, US 02.01.01 (IP), US 02.02.03, US 02.02.01, US 03.02.01 (IP), US 02.02.02, US 02.04.01, US 01.11.01 (changed), US 02.05.01, US 02.06.01 
 
 # Takeaways:
 - Have a better plan for dividing everything
