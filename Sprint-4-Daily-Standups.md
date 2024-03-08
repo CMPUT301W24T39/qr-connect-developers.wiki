@@ -26,5 +26,6 @@
 
 # March 7, 2024 (Thursday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
+- Merged branches
 - Qiao: Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
 
