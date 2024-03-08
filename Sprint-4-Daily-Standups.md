@@ -11,6 +11,7 @@
 - Luis: Worked on Git, UML, EventDeatilsPages
 - Tanmay: Worked on figma UI Mockup
 - Kevin:
+- Will: Worked on user story 02.02.03
 
 # March 6, 2024 (Wednesday)
 - _**Attendees**_: Jill, Qiao, Luis, Tanmay, Kevin, Will
@@ -23,6 +24,8 @@
 - Luis: Updated the Attendee List, event Details page, and event detail activity. 
 - Tanmay: Start implementation of loading screen
 - Kevin:
+- Will: Worked on user story 02.02.03
+
 
 # March 7, 2024 (Thursday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
@@ -36,6 +39,8 @@
   - Added features for loading screen
 - Luis:
   - Worked on notification page, UML, helped Git issues and scanning camaera page.
+- Will: 
+  - Worked on user stories 02.02.01, 02.02.02, 02.05.01
 
 # March 8, 2024 (Friday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will
@@ -49,3 +54,5 @@
   - Test case for splash
 - Luis: 
   - Linked the eventDetails to the db. Finished capcity limit feature. 
+- Will: 
+  - worked on user stories 02.02.01, 02.02.02, 02.02.03
