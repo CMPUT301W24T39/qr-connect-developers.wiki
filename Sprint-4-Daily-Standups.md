@@ -38,3 +38,5 @@
 - Discussed remainder of things that need to be completed
 - Jill: 
   - Added navigation test cases for most of the classes
+  - Added attendee notification page w/ respective test cases and javadoc comments
+  - Worked on UMl diagram
