@@ -9,7 +9,7 @@
   - Worked on updating the UI Mockups and Storyboard Sequence
 - Qiao: Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
 - Luis:
-- Tanmay:
+- Tanmay: Worked on figma UI Mockup
 - Kevin:
 
 # March 6, 2024 (Wednesday)
@@ -21,7 +21,7 @@
   - Updated the UI Mockups and Storyboard Sequence
 - Qiao: Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
 - Luis:
-- Tanmay:
+- Tanmay: Start implementation of loading screen
 - Kevin:
 
 # March 7, 2024 (Thursday)
@@ -32,6 +32,8 @@
   - Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
 - Jill:
   - Worked on UMl diagram and added Javadoc comments to most of the classes
+- Tanmay:
+  - Added features for loading screen
 
 # March 8, 2024 (Friday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will
@@ -40,3 +42,6 @@
   - Added navigation test cases for most of the classes
   - Added attendee notification page w/ respective test cases and javadoc comments
   - Worked on UMl diagram
+- Tanmay:
+  - Saving userID in device's storage
+  - Test case for splash
