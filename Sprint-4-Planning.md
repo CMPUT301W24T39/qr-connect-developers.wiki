@@ -20,5 +20,5 @@ March 3, 2024 - March 9, 2024
 4. Part 3 Organizer User Stories (Product Backlog): Luis
 5. Part 3 Attendee User Stories (Product Backlog): Jill
 6. Code/Test cases for Halfway Checkpoint user stories: Luis, Qiao, Tanmay, Will, Kevin
-7. UML diagram for Halfway Checkpoint user stories: Luis, Jill
+7. UML diagram for Halfway Checkpoint user stories: Luis, Jill, Qiao
 
