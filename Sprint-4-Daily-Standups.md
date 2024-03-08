@@ -26,6 +26,15 @@
 
 # March 7, 2024 (Thursday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
+- Discussed questions and feedback with TA during the lab session
 - Merged branches
-- Qiao: Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
+- Qiao: 
+  - Worked on user stories US 01.01.01, US 01.01.02, US 01.07.01
+- Jill:
+  - Worked on UMl diagram and added Javadoc comments to most of the classes
 
+# March 8, 2024 (Friday)
+- _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will
+- Discussed remainder of things that need to be completed
+- Jill: 
+  - Added navigation test cases for most of the classes
