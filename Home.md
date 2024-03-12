@@ -49,3 +49,23 @@
   - [Sprint Planning](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-4-Planning)
   - [Daily Standups](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-4-Daily-Standups)
   - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-4-Review-and-Retrospective)
+
+- Sprint  5 (March 10,  2024 - March 16,  2024)
+  - [Sprint Planning](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-5-Planning)
+  - [Daily Standups](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-5-Daily-Standups)
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-5-Review-and-Retrospective)
+
+- Sprint  6 (March 17,  2024 - March 23,  2024)
+  - [Sprint Planning](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-6-Planning)
+  - [Daily Standups](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-6-Daily-Standups)
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-6-Review-and-Retrospective)
+
+- Sprint  7 (March 24,  2024 - March 30,  2024)
+  - [Sprint Planning](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-7-Planning)
+  - [Daily Standups](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-7-Daily-Standups)
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-7-Review-and-Retrospective)
+
+- Sprint  8 (March 31,  2024 - April 6,  2024)
+  - [Sprint Planning](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-8-Planning)
+  - [Daily Standups](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-8-Daily-Standups)
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T39/qr-connect-developers/wiki/Sprint-8-Review-and-Retrospective)
