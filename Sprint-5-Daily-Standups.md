@@ -9,3 +9,7 @@
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
 - Part 3 Demo with TA
 - Discussed feedback for Part 3 with TA
+
+# March 16, 2024 (Saturday)
+- Jill:
+  - Added the rest of the main classes and test case classes for the rest of the pages of the app (skeleton to add onto)
