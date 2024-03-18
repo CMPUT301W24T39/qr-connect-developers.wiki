@@ -7,7 +7,9 @@
 - Tanmay:
   - Start integrating loading screen with firebase
 - Jill:
-  - Made Part 3 Demo organization document 
+  - Made Part 3 Demo organization document
+- Qiao:
+  - Solved the problems in the code
 
 # March 14, 2024 (Thursday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
@@ -17,3 +19,5 @@
 # March 16, 2024 (Saturday)
 - Jill:
   - Added the rest of the main classes and test case classes for the rest of the pages of the app (skeleton to add onto)
+- Qiao:
+  - Worked on US 01.06.01 and US 01.01.01
