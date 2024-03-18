@@ -1,4 +1,4 @@
-#### Note: Bit of a slower week for progress, focusing on preparing for the Part 3 Demo and working on anything left from Part 3
+#### Note: Focusing on preparing for the Part 3 Demo and working on anything left from Part 3 (slower week)
 
 ### March 10, 2024 (Sunday) - March 16, 2024 (Saturday)
 
