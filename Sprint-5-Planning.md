@@ -20,4 +20,5 @@ March 10, 2024 - March 16, 2024
 4. Kevin: Set up the QR scanner to work for any QR code (not only event QR and promo QR)
 5. Tanmay: Set up a loading screen that is unique for each user
 6. Will: Set up profile information to be unique for each user
+7. Qiao: QR Code functionalities
 
