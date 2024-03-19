@@ -23,3 +23,5 @@
   - Added the rest of the main classes and test case classes for the rest of the pages of the app (skeleton to add onto)
 - Qiao:
   - Worked on US 01.06.01 and US 01.01.01
+- Luis:
+  - QRCode template and different activities based on scanning results. 
