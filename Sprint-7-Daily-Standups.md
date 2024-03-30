@@ -4,3 +4,8 @@
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will
 - Discuss what we did throughout last week
 - Discuss what we plan to do this week
+
+# March 28, 2024 (Thursday)
+- _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will
+- Discuss what we did throughout last week
+- Discuss what we plan to do this week
