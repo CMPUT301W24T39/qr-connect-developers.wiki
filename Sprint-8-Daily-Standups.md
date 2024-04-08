@@ -13,3 +13,4 @@
 - Discuss what we plan to do this week
  - Qiao: 
    - debug codes and optimize functions
+   - work on CRC cards and UML diagram
