@@ -9,3 +9,5 @@
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will
 - Discuss what we did throughout last week
 - Discuss what we plan to do this week
+ - Qiao: 
+   - debug codes and optimize functions
