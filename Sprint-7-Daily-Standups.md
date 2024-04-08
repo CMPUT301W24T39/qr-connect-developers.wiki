@@ -12,7 +12,8 @@
  - Qiao: 
    - debug codes and optimize functions
  - Jill: 
-   - work on notifications
+   - worked on notifications and milestones (US 02.03.01, US 01.03.01, US 01.05.01), worked on setting up the admin profile browse (US 04.05.01, US 04.02.01)
+- finished admin browse events and delete events (US 04.01.01, US 04.04.01)
  - Luis: 
    - work on check-in icons
  - Will: 
