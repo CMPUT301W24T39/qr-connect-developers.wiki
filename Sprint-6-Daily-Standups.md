@@ -31,11 +31,15 @@
    - debug codes and optimize functions
  - Jill: 
    - work on notifications
+   - debug codes
  - Luis: 
    - work on check-in icons
+   - debug codes
  - Will: 
    - work on admin browse profiles and user profile page
+   - debug codes
  - Tanmay: 
    - work on signing up users
+   - optimize the functions of browsing events
  - Kevin: 
    - work on map locations
