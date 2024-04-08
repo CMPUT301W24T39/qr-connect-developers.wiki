@@ -27,10 +27,12 @@
    - work on admin browse and delete images
  - Jill: 
    - work on notifications
+   - optimize notifications
  - Luis: 
    - work on check-in icons
  - Will: 
    - work on admin browse profiles, user profile page, and UML
+   - optimize user profile functions
  - Tanmay: 
    - work on signing up users
  - Kevin: 
