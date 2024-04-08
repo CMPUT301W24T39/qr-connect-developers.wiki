@@ -13,7 +13,7 @@
  - Will: 
    - work on admin browse profiles and user profile page
  - Tanmay: 
-   - work on signing up users
+   - testing signup users
  - Kevin: 
    - work on map locations
 
@@ -28,6 +28,7 @@
  - Jill: 
    - work on notifications
    - optimize notifications
+   - edit UI mockups and storyboard
  - Luis: 
    - work on check-in icons
    - debug check-in icons and signing up users functions
@@ -35,6 +36,6 @@
    - work on admin browse profiles, user profile page, and UML
    - optimize user profile functions
  - Tanmay: 
-   - work on signing up users
+   - edit UI mockup
  - Kevin: 
    - work on map locations
