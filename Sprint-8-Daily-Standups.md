@@ -30,6 +30,7 @@
    - optimize notifications
  - Luis: 
    - work on check-in icons
+   - debug check-in icons and signing up users functions
  - Will: 
    - work on admin browse profiles, user profile page, and UML
    - optimize user profile functions
