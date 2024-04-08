@@ -9,3 +9,6 @@
 # Completed Work
  - All works are done
 # Takeaways:
+ - Work as early as possible
+ - Have more communication to Work efficiently
+ - Frequent updates on your progress
