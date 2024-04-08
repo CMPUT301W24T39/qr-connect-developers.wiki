@@ -24,6 +24,7 @@
  - Qiao: 
    - debug codes and optimize functions
    - work on CRC cards and UML diagram
+   - work on admin browse and delete images
  - Jill: 
    - work on notifications
  - Luis: 
