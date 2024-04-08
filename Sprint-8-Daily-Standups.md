@@ -26,7 +26,7 @@
    - work on CRC cards and UML diagram
    - work on admin browse and delete images
  - Jill: 
-   - work on notifications
+   - work on notifications and milestones (US 02.03.01, US 01.03.01, US 01.05.01)
    - optimize notifications
    - edit UI mockups and storyboard
  - Luis: 
