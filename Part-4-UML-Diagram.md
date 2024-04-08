@@ -10,7 +10,13 @@ Link: [UML Diagram](https://app.diagrams.net/#G1vEhgAU552cSaf0j4hdn-NrOX9U_nMBNd
 
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/d9436124-8fac-465e-83a3-206a07c7222d)
 
-![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/35697ad4-3999-4c4f-bedb-50487114861b)
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/7a97970c-ad76-4a5a-b8db-6dae949caf63)
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/c0a78317-94f5-4711-9033-c5bc7698100a)
+
+![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/b54393f2-babf-41df-8a09-46f370e19142)
+
+
 
 
 
