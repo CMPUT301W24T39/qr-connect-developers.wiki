@@ -10,8 +10,10 @@
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
 - Discuss what we did throughout last week
 - Discuss what we plan to do this week
+Qiao: debug codes and optimize functions
 
 # March 21, 2024 (Thursday)
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
 - Discussed Part 4 progress with TA
 - Discussed Part 4 plan with TA
+Qiao: debug codes and optimize functions
