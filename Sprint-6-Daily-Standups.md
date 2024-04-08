@@ -13,7 +13,7 @@
  - Qiao: 
    - debug codes and optimize functions
  - Jill: 
-   - work on notifications
+   - look over test cases
  - Luis: 
    - work on check-in icons
  - Will: 
