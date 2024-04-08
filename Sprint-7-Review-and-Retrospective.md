@@ -7,6 +7,7 @@
 - [x] Kevin
 
 # Completed Work
+ - Events shown in homepage are the users only
  - Most user stories are done. The following works are debugging the codes and continuing working on the user stories that are not finished yet.
  - Set up for browsing event posters
  - Additional test cases
