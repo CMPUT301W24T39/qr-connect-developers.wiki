@@ -1,9 +1,6 @@
 # User Interface Mockups 
  Link: [Figma](https://www.figma.com/file/Ac2dZDV4r8goagrrRIEnTT/CMPUT301T39?type=design&node-id=0-1&mode=design&t=ua02impwDlhlqlMy-0)
 
-# Storyboard Sequences
- Link: [FigJam](https://www.figma.com/file/Qc1Usq43UmyqNI2kuunQIo/QR-Connect-Story-Board?type=whiteboard&node-id=0-1&t=ACOMBVOLlOTOfO3l-0) 
-
 # Loading Screen 
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/f113a519-6465-4720-a3d8-2978dce10eb6)
 
@@ -19,5 +16,9 @@
 
 # Other 
 ![image](https://github.com/CMPUT301W24T39/qr-connect-developers/assets/131290306/a53505bc-e770-47d0-a079-23de9c29675e)
+
+# Storyboard Sequences
+ Link: [FigJam](https://www.figma.com/file/Qc1Usq43UmyqNI2kuunQIo/QR-Connect-Story-Board?type=whiteboard&node-id=0-1&t=ACOMBVOLlOTOfO3l-0) 
+
 
 
