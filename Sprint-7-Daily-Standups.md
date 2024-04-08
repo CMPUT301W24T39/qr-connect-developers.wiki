@@ -11,3 +11,13 @@
 - Discuss what we plan to do this week
  - Qiao: 
    - debug codes and optimize functions
+ - Jill: 
+   - work on notifications
+ - Luis: 
+   - work on check-in icons
+ - Will: 
+   - work on admin browse profiles and user profile page
+ - Tanmay: 
+   - work on signing up users
+ - Kevin: 
+   - work on map locations
