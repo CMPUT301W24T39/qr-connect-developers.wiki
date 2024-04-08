@@ -17,4 +17,5 @@
 - _**Attendees**_: Jill, Tanmay, Qiao, Luis, Will, Kevin
 - Discussed Part 4 progress with TA
 - Discussed Part 4 plan with TA
-Qiao: debug codes and optimize functions
+ - Qiao: 
+   - debug codes and optimize functions
